@@ -653,7 +653,7 @@ const WORKS = [
 const CV_DATA = {
     "profile": {
         "name": "JEONG YUNSU",
-        "email": "jngys.work@gmail.com",
+        "email": "jngys.works@gmail.com",
         "site": "jeongyunsu.com",
         "location": "Seoul, South Korea"
     },
